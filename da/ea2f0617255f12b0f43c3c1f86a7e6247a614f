@@ -1,0 +1,23 @@
+.oxfmtrc.json
+  s_70714c00aba331::t_344d53063eab19 1-11
+pnpm-lock.yaml
+  s_70714c00aba331::t_476f14730b0d04 1-2039
+vitest.evals.config.ts
+  s_70714c00aba331::t_c7e2546cdd89b9 1-9
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.10",
+  "base_commit_sha": "daea2f0617255f12b0f43c3c1f86a7e6247a614f",
+  "prompts": {},
+  "sessions": {
+    "s_70714c00aba331": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "f232b1d6-b7e6-4d0d-8c6e-4661e7329044",
+        "model": "claude-fable-5"
+      },
+      "human_author": "Yusuke Wada <yusuke@kamawada.com>"
+    }
+  }
+}
